@@ -1,1 +1,1 @@
-version:a on branch-a
+Version: A+B merged
